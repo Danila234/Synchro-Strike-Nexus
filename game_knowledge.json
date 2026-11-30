@@ -1,0 +1,185 @@
+
+{
+  "game": {
+    "name": "Synchro-Strike Nexus",
+    "genre": "Simultaneous turn-based strategy",
+    "platform": "PC",
+    "setting": "Science fiction",
+    "visual_style": "Low-poly, futuristic, cyan and red neon",
+    "description": "A competitive team-based strategy game with simultaneous planning and real-time execution."
+  },
+  "mechanics": {
+    "planning": "Both teams secretly plan their actions.",
+    "execution": "Both teams execute their selected actions simultaneously.",
+    "principles": [
+      "Prediction",
+      "Team coordination",
+      "Class synergy",
+      "Resource management"
+    ]
+  },
+  "classes": [
+    {
+      "name": "Soldier",
+      "name_ru": "Солдат",
+      "role": "Universal class",
+      "strength": "Versatility",
+      "weakness": "Limited specialization",
+      "difficulty": "Easy",
+      "synergy": ["Medic", "Shield"]
+    },
+    {
+      "name": "Sniper",
+      "name_ru": "Снайпер",
+      "role": "Ranged game specialist",
+      "strength": "Long-range game abilities",
+      "weakness": "Limited flexibility",
+      "difficulty": "Medium",
+      "synergy": ["Shield", "Engineer"]
+    },
+    {
+      "name": "Shield",
+      "name_ru": "Щитовик",
+      "role": "Team defender",
+      "strength": "Protection of allies",
+      "weakness": "Low mobility",
+      "difficulty": "Easy",
+      "synergy": ["Medic", "Soldier"]
+    },
+    {
+      "name": "Ninja",
+      "name_ru": "Ниндзя",
+      "role": "Mobile specialist",
+      "strength": "Mobility and stealth mechanics",
+      "weakness": "Low durability",
+      "difficulty": "Hard",
+      "synergy": ["Soldier", "Trapper"]
+    },
+    {
+      "name": "Trapper",
+      "name_ru": "Ловушечник",
+      "role": "Game area control",
+      "strength": "Special fictional gadgets",
+      "weakness": "Complex gameplay",
+      "difficulty": "Hard",
+      "synergy": ["Engineer", "Ninja"]
+    },
+    {
+      "name": "Medic",
+      "name_ru": "Медик",
+      "role": "Team support",
+      "strength": "Restoring ally health",
+      "weakness": "Limited independent effectiveness",
+      "difficulty": "Medium",
+      "synergy": ["Shield", "Annihilator"]
+    },
+    {
+      "name": "Annihilator",
+      "name_ru": "Анигилятор",
+      "role": "Heavy class",
+      "strength": "High durability",
+      "weakness": "Low mobility",
+      "difficulty": "Medium",
+      "synergy": ["Medic", "Engineer"]
+    },
+    {
+      "name": "Liquidator",
+      "name_ru": "Ликвидатор",
+      "role": "Energy ability specialist",
+      "strength": "Area-based fictional abilities",
+      "weakness": "Limited versatility",
+      "difficulty": "Medium",
+      "synergy": ["Shield", "Medic"]
+    },
+    {
+      "name": "Engineer",
+      "name_ru": "Инженер",
+      "role": "Technical support",
+      "strength": "Fictional defensive structures",
+      "weakness": "Dependence on gadgets",
+      "difficulty": "Hard",
+      "synergy": ["Trapper", "Shield"]
+    }
+  ],
+  "proposed_maps": [
+    {
+      "name": "Nexus Station",
+      "theme": "Orbital research station"
+    },
+    {
+      "name": "Cryo Sector",
+      "theme": "Frozen research facility"
+    },
+    {
+      "name": "Crimson Reactor",
+      "theme": "Futuristic industrial complex"
+    },
+    {
+      "name": "Echo Colony",
+      "theme": "Abandoned space colony"
+    }
+  ],
+  "proposed_modes": [
+    {
+      "name": "Elimination",
+      "description": "Competitive team mode"
+    },
+    {
+      "name": "Core Control",
+      "description": "Objective-based game mode"
+    },
+    {
+      "name": "Training",
+      "description": "Practice classes and mechanics"
+    }
+  ],
+  "proposed_teams": {
+    "beginner": ["Soldier", "Shield", "Medic"],
+    "balanced": ["Soldier", "Sniper", "Medic"],
+    "technical": ["Engineer", "Trapper", "Medic"],
+    "heavy": ["Annihilator", "Shield", "Medic"],
+    "mobile": ["Ninja", "Soldier", "Medic"]
+  },
+  "proposed_lore": "In the distant future, humanity has established colonies across multiple star systems. Nexus is an advanced synchronization network connecting competing teams.",
+  "website": {
+    "features": [
+      "Registration",
+      "Authentication",
+      "Player profile",
+      "Cosmetic store",
+      "Purchase history",
+      "Activation keys",
+      "AI Advisor"
+    ],
+    "platform": "Desktop"
+  },
+  "store": {
+    "currency": "USD",
+    "payment_mode": "PayPal Sandbox",
+    "real_money": false,
+    "items": [
+      {
+        "name": "Arctic Skin",
+        "price": 4.99
+      },
+      {
+        "name": "Crimson Skin",
+        "price": 4.99
+      },
+      {
+        "name": "Nexus Sticker",
+        "price": 0.99
+      }
+    ],
+    "activation_keys": "Available in the player profile after successful sandbox purchase."
+  },
+  "development_status": {
+    "website": "Working prototype",
+    "gameplay": "In development",
+    "class_balance": "Preliminary concept",
+    "maps": "Proposed",
+    "modes": "Proposed",
+    "lore": "Proposed",
+    "team_compositions": "Proposed"
+  }
+}
