@@ -1,4 +1,5 @@
-from advisor import router as advisor_router
+from ml.predictor import router as ml_router
+from ai.advisor import router as advisor_router
 from payments import router as payments_router
 from store import router as store_router
 import sqlite3
@@ -170,3 +171,4 @@ def profile(user=Depends(get_current_user)):
 app.include_router(store_router)
 app.include_router(payments_router)
 app.include_router(advisor_router)
+app.include_router(ml_router)
