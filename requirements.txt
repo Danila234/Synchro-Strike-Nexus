@@ -6,3 +6,6 @@ PyJWT
 httpx
 python-dotenv
 openai
+scikit-learn
+pandas
+joblib
