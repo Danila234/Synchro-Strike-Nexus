@@ -2,15 +2,16 @@
 import { ref, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { useRouter } from 'vue-router'
 import { apiRequest, token, logout } from '../api'
+import { messages, loading } from '../chatSession'
 
 const router = useRouter()
 
 const input = ref('')
-const loading = ref(false)
 const error = ref('')
 const chatWindow = ref(null)
 const page = ref(null)
 const pageHeight = ref(600)
+
 let observer
 let frame
 
@@ -36,7 +37,7 @@ onBeforeUnmount(() => {
   observer?.disconnect()
   cancelAnimationFrame(frame)
 })
-const messages = ref([])
+
 
 const suggestions = [
   'Which class should I choose as a beginner?',
