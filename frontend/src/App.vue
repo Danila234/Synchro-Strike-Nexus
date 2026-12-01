@@ -1,4 +1,3 @@
-
 <script setup>
 import {
   RouterLink,
@@ -33,6 +32,8 @@ function signOut() {
         <RouterLink to="/store">Store</RouterLink>
 
         <RouterLink to="/advisor">AI Advisor</RouterLink>
+
+        <RouterLink to="/predictor">Squad Predictor</RouterLink>
 
         <RouterLink to="/profile">Profile</RouterLink>
 
